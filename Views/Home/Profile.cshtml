@@ -1,0 +1,87 @@
+@model Prueba_Upscale.Models.ViewModels.ProfileViewModel
+@{
+    Layout = "_LayoutProfile";
+    ViewBag.UserName = Model.FullName;
+    ViewBag.UserPosition = Model.Position;
+}
+
+<div class="profile-container">
+    <h4 class="profile-title">Perfil de usuario</h4>
+
+    <div class="profile-header">
+        <div class="avatar">
+            <img src="~/img/avatar-default.svg" alt="Avatar" />
+        </div>
+        <div class="profile-info">
+            <h5>@Model.FullName <span class="badge bg-success">Activo</span></h5>
+            <small>@Model.Position</small>
+        </div>
+    </div>
+
+    <ul class="nav nav-tabs mt-3">
+        <li class="nav-item">
+            <a class="nav-link active">Información básica</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link disabled">Responsabilidades</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link disabled">Historial de responsabilidades</a>
+        </li>
+    </ul>
+
+    <div class="profile-fields mt-3">
+        <div class="row mb-3">
+            <div class="col-md-4">
+                <label>Nombres</label>
+                <div class="field-value">@Model.FirstName</div>
+            </div>
+            <div class="col-md-4">
+                <label>Primer Apellido</label>
+                <div class="field-value">@Model.FirstLastName</div>
+            </div>
+            <div class="col-md-4">
+                <label>Segundo Apellido</label>
+                <div class="field-value">@Model.SecondLastName</div>
+            </div>
+        </div>
+        <div class="row mb-3">
+            <div class="col-md-4">
+                <label>Tipo de Documento de Identidad</label>
+                <div class="field-value">@Model.DocumentType</div>
+            </div>
+            <div class="col-md-4">
+                <label>N° de Documento de Identidad</label>
+                <div class="field-value">@Model.DocumentNumber</div>
+            </div>
+            <div class="col-md-4">
+                <label>Fecha de nacimiento</label>
+                <div class="field-value">@Model.BirthDate.ToString("dd / MM / yyyy")</div>
+            </div>
+        </div>
+        <div class="row mb-3">
+            <div class="col-md-4">
+                <label>Nacionalidad</label>
+                <div class="field-value">@Model.Nationality</div>
+            </div>
+            <div class="col-md-4">
+                <label>Sexo</label>
+                <div class="field-value">@Model.Gender</div>
+            </div>
+            <div class="col-md-4">
+                <label>Correo electrónico principal</label>
+                <div class="field-value">@Model.Email</div>
+            </div>
+        </div>
+        <div class="row mb-3">
+            <div class="col-md-4">
+                <label>Tipo de Contratación</label>
+                <div class="field-value">@Model.ContractType</div>
+            </div>
+            <div class="col-md-4">
+                <label>Fecha de contratación</label>
+                <div class="field-value">@Model.HireDate.ToString("dd / MM / yyyy")</div>
+            </div>
+        </div>
+    </div>
+</div>

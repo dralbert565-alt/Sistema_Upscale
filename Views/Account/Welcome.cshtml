@@ -1,0 +1,17 @@
+@{
+    Layout = "_Layout";
+}
+
+<div class="welcome-container">
+    <div class="welcome-card">
+        <div class="welcome-icon">
+            <img src="~/img/welcome-icon.svg" alt="Bienvenido" />
+        </div>
+        <h4>¡Bienvenida, @ViewBag.UserName!</h4>
+        <p>Su cuenta en el aplicativo X está activada.</p>
+        <p>Ya puede iniciar sesión.</p>
+        <a asp-controller="Account" asp-action="Login" class="btn btn-primary mt-3">
+            Iniciar sesión
+        </a>
+    </div>
+</div>

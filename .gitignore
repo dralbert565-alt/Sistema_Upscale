@@ -1,0 +1,42 @@
+## [ Estándar de .NET ]
+bin/
+obj/
+/out/
+.vscode/
+.idea/
+
+## [ JetBrains Rider ]
+*.sln.iml
+*.user
+*.suo
+.idea/
+.shelf/
+_ReSharper*/
+
+## [ Configuración de Usuario / Secretos ]
+appsettings.Development.json
+appsettings.Local.json
+usersecrets.json
+*.usersecrets
+
+## [ Entity Framework & Bases de Datos ]
+*.db
+*.db-shm
+*.db-wal
+*.sql
+*.sqlite
+/Migrations/
+
+## [ Archivos de Sistema (Linux/Zorin) ]
+.DS_Store
+.directory
+Desktop.ini
+.Trash-*
+
+## [ Logs ]
+*.log
+logs/
+publish/
+
+## [ Docker ]
+.dockerignore
